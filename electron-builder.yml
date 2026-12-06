@@ -2,7 +2,7 @@ appId: com.bluerangala.cc-ai-tools
 productName: cc-ai-tools
 publish:
   provider: github
-  owner: lawyerch-dev
+  owner: coding-products
   repo: cc-ai-tools
 directories:
   buildResources: build
