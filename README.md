@@ -21,6 +21,8 @@
 
 本项目 Fork 自 [ZToolsCenter/ZTools](https://github.com/ZToolsCenter/ZTools)，感谢原作者及所有贡献者。
 
+完整版权与来源说明见 [NOTICE](./NOTICE)。
+
 ## ✨ 特性
 
 - 🚀 **快速启动** — 拼音搜索、正则匹配、历史记录、固定应用
